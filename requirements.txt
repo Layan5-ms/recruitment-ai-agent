@@ -1,0 +1,7 @@
+streamlit>=1.36
+pymupdf>=1.24
+sentence-transformers>=3.0
+numpy>=1.26
+gspread>=6.0
+pytest>=8.0
+reportlab>=4.0  # only for make_sample_cvs.py and one test

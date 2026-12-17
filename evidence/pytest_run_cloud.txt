@@ -1,0 +1,44 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/claude/recruitment_mvp
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collecting ... collected 35 items / 1 skipped
+
+test_scoring.py::test_interface_keys_and_types PASSED                    [  2%]
+test_scoring.py::test_formula_matches_components PASSED                  [  5%]
+test_scoring.py::test_alias_ml_counts_as_machine_learning PASSED         [  8%]
+test_scoring.py::test_missing_skill_is_not_documented PASSED             [ 11%]
+test_scoring.py::test_ranking_a_b_c PASSED                               [ 14%]
+test_scoring.py::test_project_score_is_capped_at_one PASSED              [ 17%]
+test_scoring.py::test_zero_coverage_gives_low_but_valid_score PASSED     [ 20%]
+test_scoring.py::test_missing_sections_are_handled PASSED                [ 22%]
+test_scoring.py::test_only_skills_section PASSED                         [ 25%]
+test_scoring.py::test_personal_text_not_used_as_evidence PASSED          [ 28%]
+test_scoring.py::test_skill_word_boundaries PASSED                       [ 31%]
+test_scoring.py::test_invalid_inputs_raise[args0] PASSED                 [ 34%]
+test_scoring.py::test_invalid_inputs_raise[args1] PASSED                 [ 37%]
+test_scoring.py::test_invalid_inputs_raise[args2] PASSED                 [ 40%]
+test_scoring.py::test_invalid_inputs_raise[args3] PASSED                 [ 42%]
+test_scoring.py::test_invalid_inputs_raise[args4] PASSED                 [ 45%]
+test_scoring.py::test_duplicate_required_skills_counted_once PASSED      [ 48%]
+test_storage.py::test_writes_header_and_serialised_lists PASSED          [ 51%]
+test_storage.py::test_old_rows_are_cleared_after_write PASSED            [ 54%]
+test_storage.py::test_formula_like_evidence_is_written_raw PASSED        [ 57%]
+test_storage.py::test_one_retry_then_success PASSED                      [ 60%]
+test_storage.py::test_failure_after_retry_raises_storage_error PASSED    [ 62%]
+test_storage.py::test_invalid_data_rejected_before_writing[bad0] PASSED  [ 65%]
+test_storage.py::test_invalid_data_rejected_before_writing[x] PASSED     [ 68%]
+test_storage.py::test_invalid_data_rejected_before_writing[bad2] PASSED  [ 71%]
+test_storage.py::test_invalid_data_rejected_before_writing[bad3] PASSED  [ 74%]
+test_storage.py::test_invalid_data_rejected_before_writing[bad4] PASSED  [ 77%]
+test_storage.py::test_invalid_data_rejected_before_writing[bad5] PASSED  [ 80%]
+test_storage.py::test_invalid_data_rejected_before_writing[bad6] PASSED  [ 82%]
+test_storage.py::test_invalid_data_rejected_before_writing[bad7] PASSED  [ 85%]
+test_storage.py::test_invalid_data_rejected_before_writing[bad8] PASSED  [ 88%]
+test_storage.py::test_invalid_data_rejected_before_writing[bad9] PASSED  [ 91%]
+test_storage.py::test_invalid_data_rejected_before_writing[bad10] PASSED [ 94%]
+test_storage.py::test_missing_credentials_raise PASSED                   [ 97%]
+test_storage.py::test_real_google_sheet_roundtrip SKIPPED (set RUN_S...) [100%]
+
+======================== 34 passed, 2 skipped in 0.22s =========================
